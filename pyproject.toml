@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "axz-square-digit-149162536"
+version = "1.0.0"
+description = "Finite exact certificate for the square-derived ordered digit sequence 149162536 under +, -, ×, concatenation, fixed order, and directional subtraction."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

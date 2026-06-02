@@ -1,0 +1,29 @@
+{
+  "certificate": {
+    "all_interval_unique_values_generated": 107115,
+    "consecutive_positive_integers_from_1": 4123,
+    "first_missing_positive_integer": 4124,
+    "max_absolute_final_bit_length": 28,
+    "max_value": 149162536,
+    "min_value": -49162535,
+    "negative_integer_values_generated": 48216,
+    "nonpositive_integer_values_generated": 48217,
+    "positive_integer_values_generated": 56142,
+    "possible_cut_patterns": 256,
+    "unique_integer_values_generated": 104359,
+    "zero_present": true
+  },
+  "challenge": "AXZ Square Digit No-Division Ordered Arithmetic Gap",
+  "challenge_number": 6,
+  "digit_sequence": "149162536",
+  "hashes": {
+    "all_interval_values_sha256": "56bd1d419a287cc1b7f070619c91387b876e27f1f6d3f20155bea6253423c2ca",
+    "all_values_sha256": "561da5a684716b8850ba01fb08e9564d936f8d79dde308c883a5fae62f37f8da",
+    "negative_values_sha256": "139f0430ba807780fddab63d0aeb90f7be49e7f9d486ffa5d2c84c3c655f1f30",
+    "nonpositive_values_sha256": "a49fce5591f441eca17ae1d4cca872529ebf5cf5e76d6d1c6151a090174aad9e",
+    "positive_values_sha256": "dffa7afbd1b6879aaa3800b1281d954d2aaaa8a0555bdc6e7fad91e9ef48f7b8"
+  },
+  "repository": "AXZ-Square-Digit-149162536",
+  "source_note": "Square blocks 1^2, 2^2, 3^2, 4^2, 5^2, 6^2 flattened into 149162536.",
+  "truth_label": "CERTIFIED_FINITE_EXACT_INTEGER_RESULT_UNDER_STATED_RULES"
+}

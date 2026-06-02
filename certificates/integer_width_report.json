@@ -1,0 +1,5 @@
+{
+  "max_absolute_final_bit_length": 28,
+  "max_absolute_final_value": 149162536,
+  "python_integer_model": "arbitrary_precision_subject_to_available_memory"
+}
